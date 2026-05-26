@@ -1,0 +1,10 @@
+PowerShell (inicialització)
+----------------
+
+ruta al la carpeta projecte desde l'escriptori:
+
+cd C:\Users\PC\Desktop\projecte_taller
+
+construir imatge de l'API a partir del Dockerfile (instala Flask, cors, etc.) i els conecta entre ells amb la xarxa virtual taller_net:
+
+docker-compose up --build

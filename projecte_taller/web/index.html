@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Taller Mecanic - Cites</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>Taller Mecanic</h1>
+
+    <!-- formulari de demanar cita -->
+    <h2>Nova Cita</h2>
+    <form id="citaForm">
+        <label>ID del vehicle:</label><br>
+        <input type="number" id="vehicle_id" placeholder="Ex: 1" required><br><br>
+
+        <label>Data:</label><br>
+        <input type="date" id="data_cita" required><br><br>
+
+        <label>Servei:</label><br>
+        <input type="text" id="servei_sollicitat" placeholder="Ex: Canvi d'oli" required><br><br>
+
+        <button type="submit">Demanar Cita</button>
+    </form>
+
+    <!-- missatge de confirmacio o error -->
+    <p id="missatge"></p>
+    <hr>
+
+    <!-- llista de cites  -->
+    <h2>Cites Programades</h2>
+    <div id="llista-cites">Carregant...</div>
+    <hr>
+
+    <!-- llista de vehicles -->
+    <h2>Vehicles Registrats</h2>
+    <div id="llista-vehicles">Carregant...</div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

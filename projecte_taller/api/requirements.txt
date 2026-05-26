@@ -1,0 +1,4 @@
+# requeriments gon (perque funcioni)
+Flask
+mysql-connector-python
+flask-cors
