@@ -1,10 +1,26 @@
-PowerShell (inicialització)
-----------------
-
+----------------------------------------------------------------
+POWERSHELL (inicialització)
+----------------------------------------------------------------
 ruta al la carpeta projecte desde l'escriptori:
 
 cd C:\Users\PC\Desktop\projecte_taller
 
+
+----------------------------------------------------------------
 construir imatge de l'API a partir del Dockerfile (instala Flask, cors, etc.) i els conecta entre ells amb la xarxa virtual taller_net:
 
 docker-compose up --build
+
+(si hem fet canvis a la carpeta primer fer: docker-compose down)
+
+esperar a que carregui
+------------------------------------------------------------------
+! en un altre finestra power Shell ! (no tancar la anterior)
+
+crea les taulas si no exsisteixen i omple amb les dades de prova:
+
+Get-Content C:\Users\PC\Desktop\projecte_taller\db_schema.sql | docker exec -i projecte_taller-db-1 mariadb -uroot -pexample taller
+
+
+------------------------------------------------------------------
+Accedir a la web:    http://localhost:8080/
